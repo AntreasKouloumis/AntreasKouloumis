@@ -1,16 +1,16 @@
-## Hi there 👋
+# Antreas Kouloumis
 
-<!--
-**AntreasKouloumis/AntreasKouloumis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Unity and C# developer in Amsterdam, six years in XR.
 
-Here are some ideas to get you started:
+I build multi-user VR: colocated rooms where several people share one physical space, full-body tracked games for arcades, and the networking that keeps everyone in sync. Before that I worked on live animated VR commentator avatars for NFL and NHL broadcasts that aired on ESPN, Disney+ and TNT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of that work is closed source. What I can share lives here:
+
+- [Soccer-Gameplay-Simulator](https://github.com/AntreasKouloumis/Soccer-Gameplay-Simulator): Unity playback of soccer tracking data, with timeline controls in a custom inspector
+- [Soccer-Tournament-Simulator](https://github.com/AntreasKouloumis/Soccer-Tournament-Simulator): a round-robin tournament simulation in C#, with unit tests
+
+I also run [Kulusulu](https://kulusulu.com), a small game studio. We are working on a beer pong roguelike.
+
+Portfolio: [antreaskouloumis.com](https://www.antreaskouloumis.com)
+
+Email: contact@antreaskouloumis.com
